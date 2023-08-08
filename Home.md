@@ -18,16 +18,24 @@ The analysis pipeline contained the following steps:
 **1. Autofluorescence removal (not part of this repository)**
 
 **2. Tumor analysis**
+
 _2.1 Tumor segmentation_
+
 _2.2 Obtain tumor properties_
 
 **3. Macrophage analysis**
+
 _3.1 2D macrophage segmentation_
+
 _3.2 Find 3D macrophage position from 2D segmentation_
+
 _3.3 Obtain macrophage properties_
 
 **4. Visualisation**
+
 _4.1 Merge tumor and macrophage properties_
+
 _4.2 Plot data using PlotTwist_
+
 _4.3 Correlation matrix_
 
