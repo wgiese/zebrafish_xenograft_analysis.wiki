@@ -2,7 +2,7 @@ The code contains, a derivative of the PlotTwist App (see folder app/), python j
 
 To run the pipeline a local copy of the parameter file, located at /python-scripts/base/parameter.yml), has to be created in /python-scripts/local/parameter.yml.
 
-The parameter file has the following content
+In particular the local folder structure has to be specified
 ```
 data_folder: "/folder/to/data/"
 key_file_path: "/00_Extra/Details_imaging_data_3D.xls"
