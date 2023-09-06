@@ -17,7 +17,7 @@ The analysis pipeline contained the following steps:
 
 **1. Autofluorescence removal (not part of this repository)**
 
-**2. Tumor analysis**
+**2. [Tumor Analysis](https://github.com/wgiese/zebrafish_xenograft_analysis/wiki/Tumor-analysis)**
 
 _2.1 Tumor segmentation_
 
