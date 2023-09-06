@@ -15,9 +15,9 @@ A detailed description of the analysis will follow soon.
 
 The analysis pipeline contained the following steps:
 
-## 0. [General setup](https://github.com/wgiese/zebrafish_xenograft_analysis/wiki/General-setup)**
+**0. [General setup](https://github.com/wgiese/zebrafish_xenograft_analysis/wiki/General-setup)**
 
-## 1. Autofluorescence removal (not part of this repository)**
+**1. Autofluorescence removal (not part of this repository)**
 
 **2. [Tumor Analysis](https://github.com/wgiese/zebrafish_xenograft_analysis/wiki/Tumor-analysis)**
 
